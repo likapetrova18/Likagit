@@ -44,6 +44,34 @@
             <li>Конфиденциально</li>
           </ul>
         </div>
+        <div class="form-card">
+          <div class="form-top">
+            <label for="situation">Опишите вашу ситуацию</label>
+            <span id="charCount">0 / 500</span>
+          </div>
+
+          <textarea
+            id="situation"
+            rows="5"
+            maxlength="500"
+            placeholder="Например: с моей карты списали деньги без согласия...">
+          </textarea>
+
+          <p class="warning">
+            Не указывайте паспортные и банковские данные.
+          </p>
+
+          <div class="tags">
+            <button class="tag active">Персональные данные</button>
+            <button class="tag">Мошенничество</button>
+            <button class="tag">Покупки в интернете</button>
+            <button class="tag">Госуслуги</button>
+          </div>
+
+          <button id="findHelp" class="main-button">
+            Найти, кто может помочь
+          </button>
+        </div>
       </div>
     </section>
 </body>
