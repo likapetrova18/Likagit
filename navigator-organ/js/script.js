@@ -28,12 +28,6 @@ agencyButtons.forEach(function (button) {
     details.classList.toggle("open");
   });
 });
-
-
-git add js/script.js
-git commit -m "Добавлено раскрытие подробностей в карточках организаций"
-
-
 // Кнопка поиска помощи
 const findHelp = document.getElementById("findHelp");
 
