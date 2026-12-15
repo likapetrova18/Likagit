@@ -517,7 +517,7 @@ textarea:focus {
 
 /* Адаптивность */
 
-max-width: 1000px {
+@media (max-width: 1000px) {
   .hero-grid,
   .results-grid {
     grid-template-columns: 1fr;
@@ -532,7 +532,7 @@ max-width: 1000px {
   }
 }
 
-max-width: 600px {
+@media (max-width: 600px) {
   .header-button {
     display: none;
   }
