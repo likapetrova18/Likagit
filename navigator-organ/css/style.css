@@ -139,3 +139,88 @@ body {
   font-size: 14px;
   font-weight: 700;
 }
+/* Форма */
+
+.form-card {
+  background: #fff;
+  border: 1px solid rgba(23, 42, 79, 0.1);
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: 0 24px 70px rgba(23, 42, 79, 0.12);
+}
+
+.form-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+
+#charCount {
+  font-size: 12px;
+  color: #6d7890;
+}
+
+textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid rgba(23, 42, 79, 0.15);
+  border-radius: 16px;
+  background: #fafbfe;
+  font-family: inherit;
+  font-size: 16px;
+  resize: none;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #1d5da8;
+}
+
+.warning {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #6d7890;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.tag {
+  padding: 8px 14px;
+  border: 1px solid rgba(23, 42, 79, 0.12);
+  border-radius: 30px;
+  background: #fff;
+  color: #4e5d77;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tag.active {
+  background: #172a4f;
+  border-color: #172a4f;
+  color: #fff;
+}
+
+.main-button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 16px;
+  border: none;
+  border-radius: 16px;
+  background: #d52b1e;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.main-button:hover {
+  background: #bc2419;
+}
