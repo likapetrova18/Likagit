@@ -391,3 +391,95 @@ textarea:focus {
   color: rgba(255, 255, 255, 0.65);
   font-size: 14px;
 }
+/* Боковая часть */
+
+.sidebar {
+  display: grid;
+  gap: 15px;
+}
+
+.steps,
+.documents {
+  padding: 24px;
+  border-radius: 24px;
+}
+
+.steps {
+  background: #ebf1f8;
+}
+
+.documents {
+  background: #fff;
+  border: 1px solid rgba(23, 42, 79, 0.1);
+}
+
+.steps h3,
+.documents h3 {
+  margin-bottom: 18px;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.steps-count {
+  float: right;
+  font-size: 12px;
+  color: #6d7890;
+}
+
+.steps ol {
+  list-style: none;
+}
+
+.steps li {
+  margin-bottom: 20px;
+}
+
+.steps li strong {
+  display: block;
+  font-size: 14px;
+}
+
+.steps li p {
+  margin-top: 4px;
+  color: #6d7890;
+  font-size: 12px;
+}
+
+.documents ul {
+  list-style: none;
+}
+
+.documents li {
+  position: relative;
+  margin-bottom: 12px;
+  padding-left: 20px;
+  color: #4e5d77;
+  font-size: 14px;
+}
+
+.documents li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d52b1e;
+}
+
+.secondary-button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px;
+  border: 1px solid rgba(23, 42, 79, 0.15);
+  border-radius: 12px;
+  background: #fff;
+  color: #172a4f;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.secondary-button:hover {
+  background: #f4f7fb;
+}
